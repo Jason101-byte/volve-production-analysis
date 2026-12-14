@@ -3,6 +3,10 @@
 ## Overview
 An interactive Excel dashboard exploring historical petroleum production and well performance using Equinor's Volve field dataset.
 
+## Dashboard preview
+
+![Volve petroleum production dashboard](./volve%20analysis%20Dashboard.png)
+
 ## Objectives
 - Monitor annual oil and gas production trends.
 - Compare oil and water production across wells.
@@ -24,4 +28,4 @@ Microsoft Excel, Power Query, PivotTables, PivotCharts and slicers.
 Equinor — Volve field dataset. [Data source information](https://www.equinor.com/energy/volve-data-sharing)
 
 ## Limitations
-Historical descriptive analysis; no causal or predictive claims. Dashboard image and workbook will be added separately after review.
+Historical descriptive analysis; no causal or predictive claims. The Excel workbook is not yet published.
